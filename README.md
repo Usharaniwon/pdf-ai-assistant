@@ -1,8 +1,8 @@
-\# PDF AI Assistant — Ask Questions About Your PDF
+# PDF AI Assistant — Ask Questions About Your PDF
 
 
 
-\## Overview
+## Overview
 
 
 
@@ -14,7 +14,7 @@ It extracts PDF text, divides it into chunks, generates embeddings, retrieves re
 
 
 
-\## Features
+## Features
 
 
 
@@ -42,7 +42,7 @@ It extracts PDF text, divides it into chunks, generates embeddings, retrieves re
 
 
 
-\## Technologies Used
+## Technologies Used
 
 
 
@@ -64,7 +64,7 @@ It extracts PDF text, divides it into chunks, generates embeddings, retrieves re
 
 
 
-\## Project Structure
+## Project Structure
 
 
 
@@ -102,11 +102,11 @@ pdf\_ai\_assistant/
 
 
 
-\## Setup Instructions
+## Setup Instructions
 
 
 
-\### 1. Clone the repository
+### 1. Clone the repository
 
 
 
@@ -120,7 +120,7 @@ cd pdf\_ai\_assistant
 
 
 
-\### 2. Create and activate a virtual environment
+### 2. Create and activate a virtual environment
 
 
 
@@ -138,7 +138,7 @@ python -m venv .venv
 
 
 
-\### 3. Install dependencies
+### 3. Install dependencies
 
 
 
@@ -150,7 +150,7 @@ python -m pip install -r requirements.txt
 
 
 
-\### 4. Install and prepare Ollama
+### 4. Install and prepare Ollama
 
 
 
@@ -170,7 +170,7 @@ Make sure Ollama is running locally.
 
 
 
-\### 5. Run the application
+### 5. Run the application
 
 
 
@@ -186,7 +186,7 @@ Open the local URL shown in your terminal.
 
 
 
-\## How It Works
+## How It Works
 
 
 
@@ -226,7 +226,7 @@ Open the local URL shown in your terminal.
 
 
 
-\## Future Improvements
+## Future Improvements
 
 
 
@@ -244,7 +244,7 @@ Open the local URL shown in your terminal.
 
 
 
-\## Usharani
+## Usharani
 
 
 
