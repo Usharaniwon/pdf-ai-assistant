@@ -114,8 +114,7 @@ pdf\_ai\_assistant/
 
 ```bash
 
-git clone YOUR\_GITHUB\_REPOSITORY\_URL
-
+git clone https://github.com/Usharaniwon/pdf-ai-assistant.git
 cd pdf\_ai\_assistant
 
 ```
