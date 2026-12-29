@@ -4,15 +4,17 @@
 
 ## Overview
 
-
-
 PDF AI Assistant is a Python application that lets users upload a PDF and ask questions about its content using Retrieval-Augmented Generation (RAG).
-
-
 
 It extracts PDF text, divides it into chunks, generates embeddings, retrieves relevant passages, and uses a locally running Ollama language model to generate answers based on the retrieved context.
 
+## Aim of the Project
 
+To develop an intelligent PDF Question Answering Assistant using Retrieval-Augmented Generation (RAG), enabling users to upload PDF documents and interact with their content through natural language queries.
+
+The system retrieves relevant information from uploaded documents using semantic embeddings and generates context-aware responses using a locally hosted Large Language Model (LLM).
+
+The primary objective is to demonstrate the practical integration of Python, NLP, semantic search, vector embeddings, and Generative AI in a document-based question-answering application.
 
 ## Features
 
